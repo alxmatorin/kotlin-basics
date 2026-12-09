@@ -33,7 +33,9 @@ private fun setsAndMaps() {
 
 private fun filterAndMap() {
     val names = listOf("Alex", "Sam", "Anna")
-    val result = names.filter { it.startsWith("A") }.map { it.uppercase() }
+    val result = names
+        .filter { it.startsWith("A") }
+        .map { it.uppercase() }
 
     check(result == listOf("ALEX", "ANNA"))
 }

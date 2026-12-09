@@ -3,7 +3,7 @@
 Короткие независимые примеры Kotlin/JVM. Каждый урок содержит один `main()`
 и небольшие функции, демонстрирующие синтаксические конструкции.
 Стандартная функция `check` проверяет результат без тестовых зависимостей.
-Все примеры написаны на Kotlin; последний урок использует стандартные API JDK.
+Все примеры написаны на Kotlin.
 
 ## Порядок изучения
 
@@ -24,8 +24,7 @@
 | 11 | [Collections](src/main/kotlin/tutorial/Lesson11Collections.kt) | Коллекции, преобразования, группировка, Sequence |
 | 12 | [Scope Functions](src/main/kotlin/tutorial/Lesson12ScopeFunctions.kt) | `let`, `run`, `with`, `apply`, `also` |
 | 13 | [Generics](src/main/kotlin/tutorial/Lesson13Generics.kt) | Обобщённые функции, `T.() -> R`, ограничения типов, `in`, `out`, star projection |
-| 14 | [Delegation](src/main/kotlin/tutorial/Lesson14Delegation.kt) | `by`, `lazy`, `observable` |
-| 15 | [Inline Functions](src/main/kotlin/tutorial/Lesson15InlineFunctions.kt) | `inline`, `reified`, нелокальный возврат ||
+| 14 | [Inline Functions](src/main/kotlin/tutorial/Lesson14InlineFunctions.kt) | `inline`, `reified`, нелокальный возврат |
 
 ## Запуск
 
